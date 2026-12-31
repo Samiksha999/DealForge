@@ -1,0 +1,842 @@
+[
+    {
+        "task_id": "task_001",
+        "company": "Northstar Analytics",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_002",
+        "company": "Vertex Components",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_003",
+        "company": "BluePeak Systems",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_004",
+        "company": "CedarWorks Industries",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_005",
+        "company": "Meridian Technologies",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_006",
+        "company": "Aster Digital",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_007",
+        "company": "Pioneer Industrial",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_008",
+        "company": "Summit Data Group",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_009",
+        "company": "Clearwater Systems",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_010",
+        "company": "Orion Business Solutions",
+        "findings_count": 0,
+        "status": "no_issue",
+        "findings": []
+    },
+    {
+        "task_id": "task_011",
+        "company": "Northstar Analytics",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-004",
+                "evidence": {
+                    "invoice_register_amount": "13864",
+                    "ledger_amount": "11364",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_012",
+        "company": "Vertex Components",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-005",
+                "evidence": {
+                    "invoice_register_amount": "7602",
+                    "ledger_amount": "5102",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_013",
+        "company": "BluePeak Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-006",
+                "evidence": {
+                    "invoice_register_amount": "11418",
+                    "ledger_amount": "8918",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_014",
+        "company": "CedarWorks Industries",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-007",
+                "evidence": {
+                    "invoice_register_amount": "10713",
+                    "ledger_amount": "8213",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_015",
+        "company": "Meridian Technologies",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-008",
+                "evidence": {
+                    "invoice_register_amount": "7997",
+                    "ledger_amount": "5497",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_016",
+        "company": "Aster Digital",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-001",
+                "evidence": {
+                    "invoice_register_amount": "10200",
+                    "ledger_amount": "7700",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_017",
+        "company": "Pioneer Industrial",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-002",
+                "evidence": {
+                    "invoice_register_amount": "15520",
+                    "ledger_amount": "13020",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_018",
+        "company": "Summit Data Group",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-003",
+                "evidence": {
+                    "invoice_register_amount": "16267",
+                    "ledger_amount": "13767",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_019",
+        "company": "Clearwater Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-004",
+                "evidence": {
+                    "invoice_register_amount": "13460",
+                    "ledger_amount": "10960",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_020",
+        "company": "Orion Business Solutions",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-005",
+                "evidence": {
+                    "invoice_register_amount": "9896",
+                    "ledger_amount": "7396",
+                    "difference": "2500"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_021",
+        "company": "Northstar Analytics",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_6",
+                "evidence": {
+                    "billed_amount": "7178",
+                    "contract_limit": "6178",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_022",
+        "company": "Vertex Components",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_7",
+                "evidence": {
+                    "billed_amount": "10419",
+                    "contract_limit": "9419",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_023",
+        "company": "BluePeak Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "7021",
+                    "contract_limit": "6021",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_024",
+        "company": "CedarWorks Industries",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_1",
+                "evidence": {
+                    "billed_amount": "5835",
+                    "contract_limit": "4835",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_025",
+        "company": "Meridian Technologies",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_2",
+                "evidence": {
+                    "billed_amount": "11727",
+                    "contract_limit": "10727",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_026",
+        "company": "Aster Digital",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_3",
+                "evidence": {
+                    "billed_amount": "10544",
+                    "contract_limit": "9544",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_027",
+        "company": "Pioneer Industrial",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_4",
+                "evidence": {
+                    "billed_amount": "9900",
+                    "contract_limit": "8900",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_028",
+        "company": "Summit Data Group",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_5",
+                "evidence": {
+                    "billed_amount": "7720",
+                    "contract_limit": "6720",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_029",
+        "company": "Clearwater Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_6",
+                "evidence": {
+                    "billed_amount": "5795",
+                    "contract_limit": "4795",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_030",
+        "company": "Orion Business Solutions",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_7",
+                "evidence": {
+                    "billed_amount": "8865",
+                    "contract_limit": "7865",
+                    "excess": "1000"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_031",
+        "company": "Northstar Analytics",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-008",
+                "evidence": {
+                    "invoice_register_amount": "14737",
+                    "ledger_amount": "12937",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_2",
+                "evidence": {
+                    "billed_amount": "7855",
+                    "contract_limit": "7105",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_032",
+        "company": "Vertex Components",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-001",
+                "evidence": {
+                    "invoice_register_amount": "13382",
+                    "ledger_amount": "11582",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_3",
+                "evidence": {
+                    "billed_amount": "7852",
+                    "contract_limit": "7102",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_033",
+        "company": "BluePeak Systems",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-002",
+                "evidence": {
+                    "invoice_register_amount": "8584",
+                    "ledger_amount": "6784",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_4",
+                "evidence": {
+                    "billed_amount": "5194",
+                    "contract_limit": "4444",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_034",
+        "company": "CedarWorks Industries",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-003",
+                "evidence": {
+                    "invoice_register_amount": "8324",
+                    "ledger_amount": "6524",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_5",
+                "evidence": {
+                    "billed_amount": "13369",
+                    "contract_limit": "12619",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_035",
+        "company": "Meridian Technologies",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-004",
+                "evidence": {
+                    "invoice_register_amount": "7917",
+                    "ledger_amount": "6117",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_6",
+                "evidence": {
+                    "billed_amount": "10801",
+                    "contract_limit": "10051",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_036",
+        "company": "Aster Digital",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-005",
+                "evidence": {
+                    "invoice_register_amount": "10092",
+                    "ledger_amount": "8292",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_7",
+                "evidence": {
+                    "billed_amount": "11513",
+                    "contract_limit": "10763",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_037",
+        "company": "Pioneer Industrial",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-006",
+                "evidence": {
+                    "invoice_register_amount": "11635",
+                    "ledger_amount": "9835",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "8654",
+                    "contract_limit": "7904",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_038",
+        "company": "Summit Data Group",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-007",
+                "evidence": {
+                    "invoice_register_amount": "15342",
+                    "ledger_amount": "13542",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_1",
+                "evidence": {
+                    "billed_amount": "7347",
+                    "contract_limit": "6597",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_039",
+        "company": "Clearwater Systems",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-008",
+                "evidence": {
+                    "invoice_register_amount": "7745",
+                    "ledger_amount": "5945",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_2",
+                "evidence": {
+                    "billed_amount": "12277",
+                    "contract_limit": "11527",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_040",
+        "company": "Orion Business Solutions",
+        "findings_count": 2,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "invoice_amount_mismatch",
+                "reference": "INV-001",
+                "evidence": {
+                    "invoice_register_amount": "14946",
+                    "ledger_amount": "13146",
+                    "difference": "1800"
+                }
+            },
+            {
+                "issue_type": "contract_limit_exceeded",
+                "reference": "Customer_3",
+                "evidence": {
+                    "billed_amount": "6555",
+                    "contract_limit": "5805",
+                    "excess": "750"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_041",
+        "company": "Northstar Analytics",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "conflicting_contract_limits",
+                "reference": "Customer_1",
+                "evidence": {
+                    "contract_limits": [
+                        "12644",
+                        "16644"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_042",
+        "company": "Vertex Components",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "missing_contract_record",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "5246",
+                    "contract_record": "Missing"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_043",
+        "company": "BluePeak Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "conflicting_contract_limits",
+                "reference": "Customer_1",
+                "evidence": {
+                    "contract_limits": [
+                        "13839",
+                        "17839"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_044",
+        "company": "CedarWorks Industries",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "missing_contract_record",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "11469",
+                    "contract_record": "Missing"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_045",
+        "company": "Meridian Technologies",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "conflicting_contract_limits",
+                "reference": "Customer_1",
+                "evidence": {
+                    "contract_limits": [
+                        "18633",
+                        "22633"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_046",
+        "company": "Aster Digital",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "missing_contract_record",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "9527",
+                    "contract_record": "Missing"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_047",
+        "company": "Pioneer Industrial",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "conflicting_contract_limits",
+                "reference": "Customer_1",
+                "evidence": {
+                    "contract_limits": [
+                        "11840",
+                        "15840"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_048",
+        "company": "Summit Data Group",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "missing_contract_record",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "13812",
+                    "contract_record": "Missing"
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_049",
+        "company": "Clearwater Systems",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "conflicting_contract_limits",
+                "reference": "Customer_1",
+                "evidence": {
+                    "contract_limits": [
+                        "10864",
+                        "14864"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "task_id": "task_050",
+        "company": "Orion Business Solutions",
+        "findings_count": 1,
+        "status": "issue_found",
+        "findings": [
+            {
+                "issue_type": "missing_contract_record",
+                "reference": "Customer_8",
+                "evidence": {
+                    "billed_amount": "6459",
+                    "contract_record": "Missing"
+                }
+            }
+        ]
+    }
+]

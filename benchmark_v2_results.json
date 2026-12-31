@@ -1,0 +1,33 @@
+{
+    "benchmark": "DealForge Benchmark v2",
+    "tasks_evaluated": 50,
+    "true_positives": 50,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "exact_match_accuracy": 1.0,
+    "category_results": {
+        "clean": {
+            "tasks": 10,
+            "exact_matches": 10
+        },
+        "invoice_discrepancy": {
+            "tasks": 10,
+            "exact_matches": 10
+        },
+        "contract_violation": {
+            "tasks": 10,
+            "exact_matches": 10
+        },
+        "cross_document_conflict": {
+            "tasks": 10,
+            "exact_matches": 10
+        },
+        "missing_ambiguous": {
+            "tasks": 10,
+            "exact_matches": 10
+        }
+    }
+}

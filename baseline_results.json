@@ -1,0 +1,72 @@
+[
+    {
+        "scenario": "scenario_001",
+        "company": "Northstar Analytics",
+        "issue_detected": true,
+        "calculated_revenue": 86557,
+        "reported_revenue": 76557,
+        "difference": -10000,
+        "finding": "Reported revenue differs from invoice records by $10,000.",
+        "evidence": [
+            "revenue_ledger.csv",
+            "company_summary.json"
+        ],
+        "correct": true
+    },
+    {
+        "scenario": "scenario_002",
+        "company": "Vertex Components",
+        "issue_detected": true,
+        "calculated_revenue": 90674,
+        "reported_revenue": 80674,
+        "difference": -10000,
+        "finding": "Reported revenue differs from invoice records by $10,000.",
+        "evidence": [
+            "revenue_ledger.csv",
+            "company_summary.json"
+        ],
+        "correct": true
+    },
+    {
+        "scenario": "scenario_003",
+        "company": "BluePeak Systems",
+        "issue_detected": true,
+        "calculated_revenue": 111030,
+        "reported_revenue": 126030,
+        "difference": 15000,
+        "finding": "Reported revenue differs from invoice records by $15,000.",
+        "evidence": [
+            "revenue_ledger.csv",
+            "company_summary.json"
+        ],
+        "correct": true
+    },
+    {
+        "scenario": "scenario_004",
+        "company": "CedarWorks Industries",
+        "issue_detected": true,
+        "calculated_revenue": 99102,
+        "reported_revenue": 114102,
+        "difference": 15000,
+        "finding": "Reported revenue differs from invoice records by $15,000.",
+        "evidence": [
+            "revenue_ledger.csv",
+            "company_summary.json"
+        ],
+        "correct": true
+    },
+    {
+        "scenario": "scenario_005",
+        "company": "Meridian Technologies",
+        "issue_detected": true,
+        "calculated_revenue": 102843,
+        "reported_revenue": 117843,
+        "difference": 15000,
+        "finding": "Reported revenue differs from invoice records by $15,000.",
+        "evidence": [
+            "revenue_ledger.csv",
+            "company_summary.json"
+        ],
+        "correct": true
+    }
+]
