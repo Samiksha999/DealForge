@@ -1,0 +1,8 @@
+data/
+└── sample/
+    ├── manifest.json
+    ├── tasks/
+    │   └── task_001/
+    │       └── task.json
+    └── labels/
+        └── task_001.json

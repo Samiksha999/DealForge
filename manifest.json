@@ -1,0 +1,14 @@
+{
+    "benchmark_name": "DealForge Benchmark v2",
+    "total_tasks": 50,
+    "categories": {
+        "clean": 10,
+        "invoice_discrepancy": 10,
+        "contract_violation": 10,
+        "cross_document_conflict": 10,
+        "missing_ambiguous": 10
+    },
+    "task_directory": "tasks/",
+    "label_directory": "labels/",
+    "seed_policy": "Deterministic task-specific random seeds"
+}
